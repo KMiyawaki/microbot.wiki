@@ -164,3 +164,15 @@ git clone https://github.com/dusty-nv/jetbot_ros
 cd ~/catkin_ws
 catkin_make
 ```
+
+## SainSmart IMX219カメラ モジュール
+
+* カメラから得られる画像にピンク色がかかっているのを修正する。
+* [Jetson NANO フォーラムの記事](https://devtalk.nvidia.com/default/topic/1051913/jetson-nano/how-to-close-gstreamer-pipeline-in-python/post/5340291/#5340291)
+* ファイルを[ダウンロード](https://www.dropbox.com/s/ougz816496m4ilw/camera_overrides.isp?dl=0)
+* `/var/nvidia/nvcam/settings/camera_overrides.isp`として配置し、下記コマンドを実行。
+
+```shell
+sudo chmod 664 /var/nvidia/nvcam/settings/camera_overrides.isp
+sudo chown root:root /var/nvidia/nvcam/settings/camera_overrides.isp
+```
