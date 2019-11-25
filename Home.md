@@ -75,10 +75,10 @@ sudo apt install ros-melodic-laser-filters
 sudo apt install ros-melodic-slam-gmapping 
 ```
 
-* ユーザ ipbl2019 をグループ dialout に追加
+* ユーザをグループ dialout に追加
 
 ```shell
-sudo gpasswd -a ipbl2019 dialout
+sudo gpasswd -a $(whoami) dialout
 ```
 
 * 一旦ログアウト
@@ -146,7 +146,7 @@ make
 ```
 
 * 途中どのモデルをダウンロードするかが出てくる。とりあえず、デフォルトで。
-* pyTorchのどのバージョンをインストールするか聞いてくる。とりあえず、Python2.7で。
+* pyTorchのどのバージョンをインストールするか聞いてくる。とりあえず、Python2.7とPython3.6両方をインストール。
 
 ```shell
 sudo make install
